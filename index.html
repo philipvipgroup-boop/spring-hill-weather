@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Spring Hill">
+<meta name="application-name" content="Spring Hill">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Spring Hill weather</title>
+<meta name="description" content="Live current conditions and 10-day forecast for Spring Hill, Tennessee. Refreshes itself every 15 minutes.">
+<meta name="theme-color" content="#0b1433">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230b1433'/%3E%3Ccircle cx='20' cy='20' r='8' fill='%23f7e463'/%3E%3Cpath d='M16 38h20a7 7 0 0 0 0-14 10 10 0 0 0-19-2 8 8 0 0 0-1 16z' fill='%23cfd8f5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b1433;--band:#111d45;--line:#26346b;--ink:#eef2ff;--mut:#a9b4dc;--acc:#f7e463;--hot:#e8452c;--cool:#4fc1c6;--cold:#3b4fd8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{padding:calc(20px + env(safe-area-inset-top)) 0 8px}
+body{padding-inline:env(safe-area-inset-left) env(safe-area-inset-right)}
+footer{padding-bottom:calc(32px + env(safe-area-inset-bottom))!important}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(32px,6vw,52px)}
+.sub{color:var(--mut);margin:4px 0 0}
+.status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:var(--band);border:1px solid var(--line);font-size:14px;color:var(--mut)}
+.dot{width:9px;height:9px;border-radius:50%;background:#8891b5}
+.chip.live .dot{background:#43d357;box-shadow:0 0 0 4px #43d35733}
+.chip.warn .dot{background:var(--acc)}
+button{font:inherit;font-size:15px;color:var(--bg);background:var(--acc);border:0;border-radius:10px;padding:0 16px;min-height:44px;cursor:pointer;font-weight:700}
+button:focus-visible,.day:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button[disabled]{opacity:.7;cursor:default}
+#refresh{display:inline-flex;align-items:center;gap:8px}
+#refresh svg{width:18px;height:18px;flex:none}
+#refresh.busy svg{animation:spin 1s linear infinite}
+#refresh.done{background:#43d357}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#refresh.busy svg{animation:none}}
+.next{width:100%;text-align:end;color:var(--mut);font-size:13px;margin:0;min-height:1.4em}
+.msg{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:#3a2a10;color:#ffe9a8;font-size:15px;display:none}
+.msg.on{display:block}
+.alert{margin:10px 0 0;padding:12px 16px;border-radius:10px;background:#5a1a12;border:1px solid var(--hot);display:none}
+.alert.on{display:block}
+.alert b{display:block;font-size:17px}
+.alert p{margin:4px 0 0;font-size:15px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;padding-block:20px 28px;align-items:center}
+.now{display:flex;align-items:center;gap:18px}
+.now svg{width:clamp(96px,16vw,150px);height:auto;flex:none}
+.big{font-size:clamp(84px,15vw,150px);letter-spacing:-2px}
+.cond{font-size:22px;font-weight:700;margin:6px 0 0}
+.feel{color:var(--mut);margin:0}
+.headline{font-family:"Red Hat Display",sans-serif;font-weight:500;font-size:clamp(19px,2.4vw,24px);line-height:1.3;margin:18px 0 0;max-width:34ch}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.stat{background:var(--band);padding:14px 16px}
+.stat b{display:block;font-size:20px;font-family:"Red Hat Display",sans-serif}
+.stat span{color:var(--mut);font-size:14px}
+
+.days{background:var(--band);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0 30px}
+h2{font-size:clamp(26px,3.4vw,34px)}
+.scale{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:14px;margin:8px 0 16px;flex-wrap:wrap}
+.scale i{display:block;height:8px;width:min(260px,50vw);border-radius:8px;background:linear-gradient(90deg,var(--cold),var(--cool),var(--acc),var(--hot))}
+.list{display:grid;gap:8px}
+.day{display:grid;grid-template-columns:6.2em 52px minmax(0,1fr) 4.2em minmax(0,1.3fr);gap:12px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);cursor:pointer;color:inherit;min-height:64px}
+.day:hover{border-color:#3b4b8f}
+.day .dn b{display:block;font-family:"Red Hat Display",sans-serif;font-size:18px}
+.day .dn span{color:var(--mut);font-size:14px}
+.day svg{width:46px;height:46px}
+.ph{font-size:15px}
+.pp{font-size:15px;color:#9fd7ff;font-weight:700;white-space:nowrap}
+.pp.snow{color:#fff}
+.pp.low{color:var(--mut);font-weight:400}
+.rng{display:grid;grid-template-columns:2.6em minmax(0,1fr) 2.6em;gap:8px;align-items:center;font-weight:700}
+.rng .lo{color:var(--mut);text-align:end}
+.track{position:relative;height:10px;border-radius:10px;background:#1d2a5c}
+.bar{position:absolute;top:0;bottom:0;border-radius:10px}
+.det{display:none;grid-column:1/-1;border-top:1px solid var(--line);padding-top:12px;margin-top:4px;cursor:auto}
+.day[aria-expanded=true] .det{display:block}
+.det dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px 20px;margin:0;font-size:15px}
+.det dt{color:var(--mut);font-size:13px}.det dd{margin:0;font-weight:700}
+footer{padding:20px 0 32px;color:var(--mut);font-size:14px}
+footer a{color:var(--ink)}
+.today{color:var(--acc)!important}
+
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+ .next{text-align:start}.status{justify-content:flex-start}
+ .day{grid-template-columns:4.6em 40px minmax(0,1fr);row-gap:6px}
+ .day svg{width:38px;height:38px}
+ .ph{grid-column:3}
+ .pp{grid-column:1/3;grid-row:2}
+ .rng{grid-column:3;grid-row:2}
+}
+@media(prefers-reduced-motion:no-preference){.bar{transition:left .4s,width .4s}}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <div class="top">
+  <div>
+   <h1>Spring Hill, Tennessee</h1>
+   <p class="sub">Current conditions &amp; 10-day forecast</p>
+  </div>
+  <div class="status">
+   <span class="chip" id="chip"><span class="dot"></span><span id="chipTxt">Loading…</span></span>
+   <button id="refresh" type="button" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="refTxt">Refresh now</span></button>
+   <p class="next" id="next"></p>
+  </div>
+ </div>
+ <div class="alert" id="alert" role="alert"></div>
+ <div class="msg" id="msg"></div>
+</header>
+
+<section class="wrap hero" aria-label="Current conditions">
+ <div>
+  <div class="now"><span id="nowIcon"></span><div><div class="big" id="nowTemp">--°</div><p class="cond" id="nowCond">Loading the latest weather…</p><p class="feel" id="nowFeel"></p></div></div>
+  <p class="headline" id="headline"></p>
+ </div>
+ <div class="stats" id="stats"></div>
+</section>
+
+<section class="days" aria-labelledby="dh">
+ <div class="wrap">
+  <h2 id="dh">Next 10 days</h2>
+  <div class="scale"><span id="scaleLo"></span><i></i><span id="scaleHi"></span><span>· tap a day for details</span></div>
+  <div class="list" id="list"></div>
+ </div>
+</section>
+
+<footer class="wrap">
+ <p>Forecast: <a href="https://open-meteo.com/">Open-Meteo</a> (free, no account needed). Weather alerts: <a href="https://www.weather.gov/ohx/">National Weather Service, Nashville</a>. This page refreshes itself every 15 minutes and whenever you come back to it, and keeps the last forecast it received for when you're offline.</p>
+</footer>
+
+<script>
+{
+const LAT = 35.751, LON = -86.93, TZ = "America/Chicago", INTERVAL = 15 * 60 * 1000, KEY = "springhill-weather-v1";
+const URL_WX = "https://api.open-meteo.com/v1/forecast?latitude=" + LAT + "&longitude=" + LON +
+ "&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,cloud_cover,pressure_msl,wind_speed_10m,wind_direction_10m,wind_gusts_10m,dew_point_2m,visibility,uv_index" +
+ "&daily=weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min,precipitation_sum,rain_sum,snowfall_sum,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,uv_index_max,sunrise,sunset" +
+ "&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=" + encodeURIComponent(TZ) + "&forecast_days=10";
+const URL_ALERTS = "https://api.weather.gov/alerts/active?point=" + LAT + "," + LON;
+
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = v => (typeof v === "number" && isFinite(v)) ? v : null;
+const r = v => num(v) == null ? "–" : Math.round(v);
+
+let wx = null, fetchedAt = 0, nextAt = 0, busy = false, open = new Set(), lastError = "";
+
+/* ---- WMO weather codes ---- */
+const WMO = {0:["Clear","sun"],1:["Mostly clear","psun"],2:["Partly cloudy","psun"],3:["Overcast","cloud"],45:["Fog","fog"],48:["Freezing fog","fog"],
+ 51:["Light drizzle","rain"],53:["Drizzle","rain"],55:["Heavy drizzle","rain"],56:["Freezing drizzle","mix"],57:["Freezing drizzle","mix"],
+ 61:["Light rain","rain"],63:["Rain","rain"],65:["Heavy rain","rain"],66:["Freezing rain","mix"],67:["Freezing rain","mix"],
+ 71:["Light snow","snow"],73:["Snow","snow"],75:["Heavy snow","snow"],77:["Snow grains","snow"],
+ 80:["Showers","rain"],81:["Showers","rain"],82:["Heavy showers","rain"],85:["Snow showers","snow"],86:["Heavy snow showers","snow"],
+ 95:["Thunderstorms","storm"],96:["Thunderstorms, hail","storm"],99:["Severe storms, hail","storm"]};
+const wmo = c => WMO[c] || ["—","cloud"];
+const COMPASS = ["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW"];
+const dir = d => num(d) == null ? "" : COMPASS[Math.round(d / 22.5) % 16];
+
+/* ---- temperature colour ---- */
+const STOPS = [[15,[59,79,216]],[40,[79,193,198]],[65,[247,228,99]],[90,[232,69,44]]];
+function tcol(t){
+ if (t <= STOPS[0][0]) return `rgb(${STOPS[0][1]})`;
+ for (let i=1;i<STOPS.length;i++){ const [b,cb]=STOPS[i],[a,ca]=STOPS[i-1];
+  if (t <= b){ const f=(t-a)/(b-a); return `rgb(${ca.map((c,j)=>Math.round(c+(cb[j]-c)*f))})`; } }
+ return `rgb(${STOPS[3][1]})`;
+}
+
+/* ---- icons ---- */
+const SUN = '<circle cx="24" cy="24" r="9" fill="#f7e463"/><g stroke="#f7e463" stroke-width="3" stroke-linecap="round"><path d="M24 6v5M24 37v5M6 24h5M37 24h5M11.3 11.3l3.5 3.5M33.2 33.2l3.5 3.5M11.3 36.7l3.5-3.5M33.2 14.8l3.5-3.5"/></g>';
+const MOON = '<path d="M30 8a15 15 0 1 0 10 25A13 13 0 0 1 30 8z" fill="#dfe6ff"/>';
+const CLOUD = (y=0,f="#cfd8f5") => `<path transform="translate(0 ${y})" d="M14 36h22a8 8 0 0 0 0-16 11 11 0 0 0-21-2A9 9 0 0 0 14 36z" fill="${f}"/>`;
+const DROPS = '<g stroke="#6fc3ff" stroke-width="3" stroke-linecap="round"><path d="M17 40l-2 5M25 40l-2 5M33 40l-2 5"/></g>';
+const FLAKES = '<g fill="#fff"><circle cx="16" cy="42" r="2.4"/><circle cx="24" cy="45" r="2.4"/><circle cx="32" cy="42" r="2.4"/></g>';
+function icon(code, night){
+ let k = wmo(code)[1];
+ if (night && k === "sun") k = "moon"; else if (night && k === "psun") k = "pmoon";
+ let g;
+ switch(k){
+  case "sun": g = SUN; break;
+  case "moon": g = MOON; break;
+  case "psun": g = `<g transform="translate(-6 -6) scale(.8)">${SUN}</g>` + CLOUD(4); break;
+  case "pmoon": g = `<g transform="translate(-4 -6) scale(.75)">${MOON}</g>` + CLOUD(4); break;
+  case "fog": g = CLOUD(-4) + '<g stroke="#aab6e0" stroke-width="3" stroke-linecap="round"><path d="M10 38h28M14 44h20"/></g>'; break;
+  case "rain": g = CLOUD(-4,"#9fb0e6") + DROPS; break;
+  case "storm": g = CLOUD(-4,"#8796cc") + '<path d="M26 30l-6 9h5l-3 8 9-11h-5l3-6z" fill="#f7e463"/>'; break;
+  case "snow": g = CLOUD(-4) + FLAKES; break;
+  case "mix": g = CLOUD(-4,"#b8c4ee") + '<g stroke="#6fc3ff" stroke-width="3" stroke-linecap="round"><path d="M17 40l-2 5M31 40l-2 5"/></g><circle cx="24" cy="44" r="2.4" fill="#fff"/>'; break;
+  default: g = CLOUD(-2,"#aab6e0") + CLOUD(4);
+ }
+ return `<svg viewBox="0 0 48 48" role="img" aria-label="${esc(wmo(code)[0])}">${g}</svg>`;
+}
+
+/* ---- dates in Spring Hill's time zone ---- */
+const localToday = () => { try { return new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date()); } catch { return ""; } };
+const ymd = s => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || ""); return m ? new Date(+m[1], +m[2]-1, +m[3]) : null; };
+const hm = s => { const m = /T(\d{2}):(\d{2})/.exec(s || ""); if (!m) return "–"; const h = +m[1]; return `${h % 12 || 12}:${m[2]} ${h < 12 ? "AM" : "PM"}`; };
+
+/* ---- render ---- */
+function renderNow(){
+ const c = wx.current || {}, u = wx.current_units || {};
+ const night = c.is_day === 0;
+ $("nowTemp").textContent = r(c.temperature_2m) + "°";
+ $("nowCond").textContent = wmo(c.weather_code)[0];
+ $("nowFeel").textContent = num(c.apparent_temperature) == null ? "" : `Feels like ${r(c.apparent_temperature)}°`;
+ $("nowIcon").innerHTML = icon(c.weather_code, night);
+ let vis = num(c.visibility);
+ if (vis != null) vis = /ft/.test(u.visibility || "") ? vis / 5280 : vis / 1609.34;
+ const today = (wx.daily && wx.daily.time || []).indexOf(localToday());
+ const d = wx.daily || {}, i = today < 0 ? 0 : today;
+ const S = [
+  ["Wind", num(c.wind_speed_10m) == null ? null : `${dir(c.wind_direction_10m)} ${r(c.wind_speed_10m)} mph${num(c.wind_gusts_10m) ? `, gusts ${r(c.wind_gusts_10m)}` : ""}`],
+  ["Humidity", num(c.relative_humidity_2m) == null ? null : r(c.relative_humidity_2m) + "%"],
+  ["Dew point", num(c.dew_point_2m) == null ? null : r(c.dew_point_2m) + "°"],
+  ["Pressure", num(c.pressure_msl) == null ? null : (c.pressure_msl * 0.02953).toFixed(2) + " in"],
+  ["Visibility", vis == null ? null : (vis >= 10 ? Math.round(vis) : vis.toFixed(1)) + " mi"],
+  ["Cloud cover", num(c.cloud_cover) == null ? null : r(c.cloud_cover) + "%"],
+  ["UV index", num(c.uv_index) == null ? null : c.uv_index.toFixed(1)],
+  ["Sunrise · sunset", d.sunrise ? `${hm(d.sunrise[i])} · ${hm(d.sunset[i])}` : null],
+ ].filter(s => s[1] != null);
+ $("stats").innerHTML = S.map(([k,v]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join("");
+}
+
+function dayName(iso, today){
+ if (iso === today) return "Today";
+ const t = ymd(today), dt = ymd(iso);
+ if (t && dt && dt - t === 86400000) return "Tomorrow";
+ return dt ? dt.toLocaleDateString("en-US",{weekday:"short"}) : iso;
+}
+
+function headline(rows, today){
+ if (!rows.length) return "";
+ const parts = [], name = x => { const n = dayName(x.iso, today); return n === "Today" || n === "Tomorrow" ? n.toLowerCase() : n; };
+ const wet = rows.filter(x => (x.pop ?? 0) >= 70);
+ const snowy = rows.find(x => (x.snow ?? 0) >= 0.1);
+ const cold = rows.reduce((a,x) => (x.lo ?? 99) < (a.lo ?? 99) ? x : a, rows[0]);
+ const warm = rows.reduce((a,x) => (x.hi ?? -99) > (a.hi ?? -99) ? x : a, rows[0]);
+ if (wet.length) parts.push(wet.length === 1 ? `Rain likely ${name(wet[0])}` : `Rain likely on ${wet.length} days, starting ${name(wet[0])}`);
+ if (snowy) parts.push(`about ${snowy.snow.toFixed(1)} in of snow possible ${name(snowy)}`);
+ if (!wet.length && !snowy) parts.push("Mostly dry for the next 10 days");
+ parts.push(`coldest low ${r(cold.lo)}° ${name(cold)}, warmest high ${r(warm.hi)}° ${name(warm)}`);
+ const s = parts.join("; ") + ".";
+ return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+function renderDays(){
+ const d = wx.daily || {}, du = wx.daily_units || {}, today = localToday();
+ const snowFactor = /cm/.test(du.snowfall_sum || "") ? 1 / 2.54 : 1;
+ const rows = (d.time || []).slice(0,10).map((iso, i) => ({
+  iso, code: d.weather_code?.[i], hi: num(d.temperature_2m_max?.[i]), lo: num(d.temperature_2m_min?.[i]),
+  fhi: num(d.apparent_temperature_max?.[i]), flo: num(d.apparent_temperature_min?.[i]),
+  pop: num(d.precipitation_probability_max?.[i]), precip: num(d.precipitation_sum?.[i]), rain: num(d.rain_sum?.[i]),
+  snow: num(d.snowfall_sum?.[i]) == null ? null : d.snowfall_sum[i] * snowFactor,
+  wind: num(d.wind_speed_10m_max?.[i]), gust: num(d.wind_gusts_10m_max?.[i]), wdir: d.wind_direction_10m_dominant?.[i],
+  uv: num(d.uv_index_max?.[i]), rise: d.sunrise?.[i], set: d.sunset?.[i]
+ }));
+ const vals = rows.flatMap(x => [x.hi, x.lo]).filter(v => v != null);
+ const lo = Math.min(...vals), hi = Math.max(...vals), span = Math.max(hi - lo, 1);
+ $("scaleLo").textContent = isFinite(lo) ? Math.round(lo) + "°" : "";
+ $("scaleHi").textContent = isFinite(hi) ? Math.round(hi) + "°" : "";
+ $("headline").textContent = headline(rows, today);
+ $("list").innerHTML = rows.map(x => {
+  const dt = ymd(x.iso), isToday = x.iso === today;
+  const left = x.lo == null ? 0 : (x.lo - lo) / span * 100, right = x.hi == null ? 100 : (x.hi - lo) / span * 100;
+  const isSnow = (x.snow ?? 0) > 0 && wmo(x.code)[1] !== "rain";
+  const pop = x.pop ?? 0;
+  const det = [
+   ["Feels like", x.fhi == null ? null : `${r(x.flo)}° to ${r(x.fhi)}°`],
+   ["Chance of precipitation", x.pop == null ? null : pop + "%"],
+   ["Rain", x.rain ? x.rain.toFixed(2) + " in" : null],
+   ["Snow", x.snow ? x.snow.toFixed(1) + " in" : null],
+   ["Wind", x.wind == null ? null : `${dir(x.wdir)} up to ${r(x.wind)} mph${x.gust ? `, gusts ${r(x.gust)}` : ""}`],
+   ["UV index (max)", x.uv == null ? null : x.uv.toFixed(1)],
+   ["Sunrise", x.rise ? hm(x.rise) : null],
+   ["Sunset", x.set ? hm(x.set) : null],
+  ].filter(p => p[1] != null).map(([k,v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  return `<div class="day" role="button" tabindex="0" data-k="${esc(x.iso)}" aria-expanded="${open.has(x.iso)}">
+   <div class="dn"><b class="${isToday ? "today" : ""}">${esc(dayName(x.iso, today))}</b><span>${esc(dt ? dt.toLocaleDateString("en-US",{month:"short",day:"numeric"}) : "")}</span></div>
+   ${icon(x.code, false)}
+   <div class="ph">${esc(wmo(x.code)[0])}${x.precip ? `<br><span style="color:var(--mut)">${esc(isSnow && x.snow ? x.snow.toFixed(1) + " in snow" : x.precip.toFixed(2) + " in")}</span>` : ""}</div>
+   <div class="pp ${isSnow ? "snow" : pop < 30 ? "low" : ""}" title="Chance of precipitation">${isSnow ? "❄ " : ""}${esc(pop)}%</div>
+   <div class="rng"><span class="lo">${r(x.lo)}°</span><div class="track"><div class="bar" style="left:${left.toFixed(1)}%;width:${Math.max(right-left,2).toFixed(1)}%;background:linear-gradient(90deg,${tcol(x.lo ?? lo)},${tcol(x.hi ?? hi)})"></div></div><span>${r(x.hi)}°</span></div>
+   <div class="det"><dl>${det}</dl></div>
+  </div>`;
+ }).join("");
+}
+
+function renderNext(){
+ const left = Math.max(0, nextAt - Date.now());
+ $("next").textContent = busy || !nextAt ? "" : left ? `${lastError ? "Trying again" : "Next auto-update"} in ${Math.floor(left / 60000)}:${String(Math.floor(left / 1000) % 60).padStart(2,"0")}` : "Updating…";
+}
+function renderStatus(){
+ const chip = $("chip");
+ renderNext();
+ if (!fetchedAt) { $("chipTxt").textContent = busy ? "Loading…" : "No data yet"; return; }
+ const age = Date.now() - fetchedAt, mins = Math.round(age / 60000);
+ const fresh = !lastError && age < INTERVAL * 2;
+ chip.classList.toggle("live", fresh); chip.classList.toggle("warn", !fresh);
+ const t = new Date(fetchedAt).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"});
+ const dd = new Date(fetchedAt).toDateString() === new Date().toDateString() ? "" : new Date(fetchedAt).toLocaleDateString([], {month:"short", day:"numeric"}) + ", ";
+ $("chipTxt").textContent = `${fresh ? "Live" : "Last update"} · ${dd}${t}${mins ? ` (${mins} min ago)` : " (just now)"}`;
+}
+function render(){ if (!wx) return; renderNow(); renderDays(); renderStatus(); }
+function showMsg(t){ $("msg").textContent = t || ""; $("msg").classList.toggle("on", !!t); }
+
+/* ---- fetch ---- */
+function setBtn(state){
+ const b = $("refresh");
+ b.classList.toggle("busy", state === "busy"); b.classList.toggle("done", state === "done");
+ b.disabled = state === "busy";
+ $("refTxt").textContent = state === "busy" ? "Refreshing…" : state === "done" ? "Updated" : "Refresh now";
+}
+async function getJSON(url, ms){
+ const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), ms);
+ try {
+  const res = await fetch(url, {signal: ctl.signal, cache: "no-store", headers: {Accept: "application/json, application/geo+json"}});
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  return await res.json();
+ } finally { clearTimeout(t); }
+}
+async function refresh(manual){
+ if (busy) return;
+ busy = true; setBtn("busy"); renderStatus();
+ let ok = false;
+ for (let attempt = 0; attempt < 2 && !ok; attempt++) {
+  try {
+   const data = await getJSON(URL_WX, 20000);
+   if (!data || !data.daily || !Array.isArray(data.daily.time) || !data.current) throw new Error("Unexpected response");
+   wx = data; fetchedAt = Date.now(); lastError = ""; ok = true; nextAt = fetchedAt + INTERVAL;
+   try { localStorage.setItem(KEY, JSON.stringify({wx, fetchedAt})); } catch {}
+  } catch (e) {
+   lastError = e && e.name === "AbortError" ? "timed out" : (e && e.message) || "network error";
+   if (attempt === 0) await new Promise(r => setTimeout(r, 1500 + Math.random() * 1000));
+  }
+ }
+ busy = false;
+ if (ok) { showMsg(""); render(); setBtn(manual ? "done" : "idle"); if (manual) setTimeout(() => setBtn("idle"), 2000); }
+ else {
+  nextAt = Date.now() + 2 * 60 * 1000;
+  setBtn("idle");
+  showMsg(wx ? `Couldn't reach the weather service (${lastError}). Showing the last forecast received — it will try again automatically.`
+             : `Couldn't reach the weather service (${lastError}). Check your internet connection and press Refresh now.`);
+  renderStatus();
+ }
+ loadAlerts();
+}
+async function loadAlerts(){
+ try {
+  const a = await getJSON(URL_ALERTS, 15000);
+  const f = (a.features || []).map(x => x.properties || {}).filter(p => p.event);
+  const el = $("alert");
+  el.classList.toggle("on", f.length > 0);
+  el.innerHTML = f.slice(0,3).map(p => `<b>${esc(p.event)}</b><p>${esc(p.headline || "")}</p>`).join("");
+ } catch { /* alerts are optional; keep whatever was shown */ }
+}
+
+/* ---- events ---- */
+function toggle(el){ const k = el.dataset.k, on = el.getAttribute("aria-expanded") !== "true"; el.setAttribute("aria-expanded", on); on ? open.add(k) : open.delete(k); }
+$("list").addEventListener("click", e => { if (e.target.closest(".det")) return; const d = e.target.closest(".day"); if (d) toggle(d); });
+$("list").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("day")) { e.preventDefault(); toggle(e.target); } });
+$("refresh").addEventListener("click", () => refresh(true));
+document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() >= nextAt) refresh(false); });
+window.addEventListener("online", () => refresh(false));
+setInterval(() => { renderStatus(); if (!busy && !document.hidden && nextAt && Date.now() >= nextAt) refresh(false); }, 1000);
+
+/* ---- start: show saved forecast instantly, then fetch fresh ---- */
+try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.wx && s.wx.daily) { wx = s.wx; fetchedAt = s.fetchedAt || 0; render(); } } catch {}
+// a saved forecast is shown first, but stale weather is always refreshed on open
+refresh(false);
+}
+</script>
+</body>
+</html>
